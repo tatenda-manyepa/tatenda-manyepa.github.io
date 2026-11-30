@@ -303,3 +303,6 @@ footer{border-top:1px solid var(--line);background:var(--bg-2);color:var(--muted
 .arch-bridge span{display:inline-block;padding:.35rem .9rem;border:1px dashed var(--line-2);border-radius:99px;color:var(--muted);font:500 .8rem var(--mono)}
 
 @media (max-width:640px){.navlinks .status-pill{display:none}}
+.pull{margin:2.2rem 0 0;padding:1.1rem 0 1.1rem 1.4rem;border-left:3px solid var(--amber);max-width:62ch}
+.pull p{margin:0;font:500 1.3rem/1.45 var(--display);color:var(--text)}
+@media (max-width:640px){.pull p{font-size:1.1rem}}
