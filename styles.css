@@ -306,3 +306,4 @@ footer{border-top:1px solid var(--line);background:var(--bg-2);color:var(--muted
 .pull{margin:2.2rem 0 0;padding:1.1rem 0 1.1rem 1.4rem;border-left:3px solid var(--amber);max-width:62ch}
 .pull p{margin:0;font:500 1.3rem/1.45 var(--display);color:var(--text)}
 @media (max-width:640px){.pull p{font-size:1.1rem}}
+.checklist.stepped b{display:block;margin-bottom:.15rem}
